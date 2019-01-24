@@ -1,14 +1,26 @@
-Homebase is a web-based application that provides database and scheduling support
-for the Ronald McDonald Houses in Maine and Rhode Island.
+Homebase is a web-based application that provides volunteer database and scheduling support
+for the Ronald McDonald Houses in Portland and Bangor, Maine and Providence, Rhode Island.
 
-Installation: Homebase runs on an Apache/MySQL/PHP server.  To install it, visit the
-project Wiki at https://github.com/megandalster/homebasedemo2017/wiki/installation-and-reuse
+Installation: Homwebase runs on an Apache/MySQL/PHP server.  To install it, 
 
-For more details on using Homebase as a project for a CO-FOSS course, visit this site:
- https://github.com/megandalster/rmhp-homebase/wiki/project-resources
+1. Download the [Demo Version](https://drive.google.com/drive/folders/0B89idqv1KuSVX29GT01Sak9GcG8?usp=sharing), which has 2 files: homebasedemo2017.zip and homebasedb.sql
+1. create a MySQL database "homebasedb" on your server's localhost with database, user, and password 
+ = "homebasedb"
+1. Import the file "homebasedb.sql" from your downloaded Demo Version into the 
+database homebasedb.
+1. Uncompress the file "homebasedemo2017.zip" into the root directory of your server's localhost.
+1. Point your browser to the file homebasedemo2017/index.php in the root directory.  You should see the Homebase login screen.  
+1. Login with Admin1234567890 (same password) to get full administrative access to Homebase on your server.
 
-Credits: Homebase was originally developed in 2008 by Oliver Radwan, Maxwell Palmer, 
-Nolan McNair, Taylor Talmage, and Allen Tucker.  Since then, it has been significantly 
-upgraded by other student teams and is currently maintained by NPFI (https://npfi.org).
+Usage: Homebase can run stand-alone on a LAMP server or it can be embedded inside an iframe
+in a browser, which provides easy access for your users.  An example of such an embedding is
+shown at https://npfi.org/homebase-demo/.
+
+Credits: The original version of Homebase was developed in 2008 by four Bowdoin College students and an instructor for the Ronald McDonald House in Portland, ME.  It was later revised and enhanced in 2011, 2013, and 2015 by other groups of students and installed in the RMH in Bangor, ME and Providence, RI. Homebase is currently maintained by NPFI (https://npfi.org).
 
 License: GNU General Public License v3.0 (https://www.gnu.org/licenses/gpl.txt)
+
+For more details on using Homebase as a project in a CO-FOSS course, visit the project Wiki
+ (https://github.com/megandalster/rmhp-homebase/wiki/Project-Resources/).
+
+For any questions, please contact [Allen Tucker](mailto:allen@npfi.org).

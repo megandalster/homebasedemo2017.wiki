@@ -3,7 +3,7 @@ for the Ronald McDonald Houses in Portland and Bangor, Maine and Providence, Rho
 
 Installation: Homwebase runs on an Apache/MySQL/PHP server.  To install it, 
 
-1. Download the [Demo Version](https://drive.google.com/drive/folders/0B89idqv1KuSVX29GT01Sak9GcG8?usp=sharing), which has 2 files: homebasedemo2017.zip and homebasedb.sql
+1. Download [Homebase Demo](https://drive.google.com/drive/folders/0B89idqv1KuSVX29GT01Sak9GcG8?usp=sharing), which has 2 files: homebasedemo2017.zip and homebasedb.sql
 1. create a MySQL database "homebasedb" on your server's localhost with database, user, and password 
  = "homebasedb"
 1. Import the file "homebasedb.sql" from your downloaded Demo Version into the 

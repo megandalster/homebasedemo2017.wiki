@@ -16,7 +16,7 @@ Usage: Homebase can run stand-alone on a LAMP server or it can be embedded insid
 in a browser, which provides easy access for your users.  An example of such an embedding is
 shown at https://npfi.org/homebase-demo/.
 
-Credits: The original version of Homebase was developed in 2008 by four Bowdoin College students and an instructor for the Ronald McDonald House in Portland, ME.  It was later revised and enhanced in 2011, 2013, and 2015 by other groups of students and installed in the RMH in Bangor, ME and Providence, RI. Homebase is currently maintained by NPFI (https://npfi.org).
+Credits: The original version of Homebase was developed in 2008 by four Bowdoin College students and an instructor for the Ronald McDonald House in Portland, ME.  It was later revised and enhanced in 2011, 2013, and 2015 by other groups of students and installed in the RMH in Bangor, ME, Providence, RI, and Boston, MA. Homebase is currently maintained by NPFI (https://npfi.org).
 
 License: GNU General Public License v3.0 (https://www.gnu.org/licenses/gpl.txt)
 

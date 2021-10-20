@@ -21,6 +21,5 @@ Credits: The original version of Homebase was developed in 2008 by four Bowdoin 
 License: GNU General Public License v3.0 (https://www.gnu.org/licenses/gpl.txt)
 
 For more details on using Homebase as a project in a CO-FOSS course, see our book:
- (https://github.com/megandalster/rmhp-homebase/wiki/Project-Resources/).
-
+(https://npfi.org/teaching-resources/).
 For any questions, please contact [Allen Tucker](mailto:allen@npfi.org).

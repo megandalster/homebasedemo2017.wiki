@@ -10,7 +10,7 @@ Installation: Homebase runs on an Apache/MySQL/PHP server.  To install it,
 database homebasedb.
 1. Uncompress the file "homebasedemo2017.zip" into the root directory of your server's localhost.
 1. Point your browser to the file homebasedemo2017/index.php in the root directory.  You should see the Homebase login screen.  
-1. Login with Admin7039806282 (same password) to get full administrative access to Homebase on your server.
+1. Login with Admin7037806282 (same password) to get full administrative access to Homebase on your server.
 
 Usage: Homebase can run stand-alone on a LAMP server or it can be embedded inside an iframe
 in a browser, which provides easy access for your users.  An example of such an embedding is

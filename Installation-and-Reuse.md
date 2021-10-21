@@ -6,8 +6,7 @@ Installation: Homebase runs on an Apache/MySQL/PHP server.  To install it,
 1. Download [Homebase Demo](https://drive.google.com/drive/folders/1LPwZyPaewlBlhUtufcIDhzMYCMG5pWs6?usp=sharing), which has 2 files: homebasedemo2017.zip and homebasedb.sql
 1. create a MySQL database "homebasedb" on your server's localhost with user and password 
  = "homebasedb"
-1. Import the file "homebasedb.sql" from your downloaded Demo Version into the 
-database homebasedb.
+1. Import the file "homebasedb.sql" into your newly created database homebasedb.
 1. Uncompress the file "homebasedemo2017.zip" into the root directory of your server's localhost.
 1. Point your browser to the file homebasedemo2017/index.php in the root directory.  You should see the Homebase login screen.  
 1. Login with Admin7037806282 (same password) to get full administrative access to Homebase on your server.

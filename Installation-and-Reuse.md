@@ -1,7 +1,7 @@
 Homebase is a web-based application that provides volunteer database and scheduling support
 for the Ronald McDonald Houses in Portland and Bangor, Maine and Providence, Rhode Island.
 
-Installation: Homebase runs on an Apache/MySQL/PHP server.  To install a server on your Mac, Windows, or Linux machine, visit:
+Installation: Homebase runs on an Apache/MySQL/PHP server.  To install a server on your Mac, Windows, or Linux machine:
 1.  (for Mac) visit https://www.mamp.info/en/downloads/
 1.  (for Windows) visit https://www.mamp.info/en/mamp/windows/
 1.  (for Ubuntu Linux) visit https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-ubuntu-18-04

@@ -1,7 +1,7 @@
 Homebase is a web-based application that provides volunteer database and scheduling support
 for the Ronald McDonald Houses in Portland and Bangor, Maine and Providence, Rhode Island.
 
-Installation: Homebase runs on an Apache/MySQL/PHP server.  To install it, 
+Installation: Homebase runs on an Apache/MySQL/PHP server.  Be sure your server is running before installing Homebase.  To install Homebase, 
 
 1. Download [Homebase Demo](https://drive.google.com/drive/folders/1LPwZyPaewlBlhUtufcIDhzMYCMG5pWs6?usp=sharing), which has 2 files: homebasedemo2017.zip and homebasedb.sql
 1. create a MySQL database "homebasedb" on your server's localhost with user and password 

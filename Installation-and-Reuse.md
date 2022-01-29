@@ -6,7 +6,7 @@ Installation: Homebase runs on an Apache/MySQL/PHP server.  To download a server
 1.  (for Windows) visit https://www.mamp.info/en/mamp/windows/
 1.  (for Ubuntu Linux) visit https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-ubuntu-18-04
 
-For more details on installing and setting up a MAMP server, go [here](https://
+For more details on installing and setting up a MAMP server, go [here](https://github.com/megandalster/homebasedemo2017/wiki/Installing-and-Setting-Up-a-MAMP-Server)
 
 Be sure your server is running on http://localhost before installing Homebase.  To install Homebase, 
 

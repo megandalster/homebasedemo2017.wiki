@@ -5,4 +5,4 @@ To install and set up a MAMP server on your computer, first download it from one
 
 When you complete the MAMP installation, you'll see the following display:
 
-![Tux, the Linux mascot](/../images/mamp1.png)
+![Tux, the Linux mascot](https://github.com/megandalster/homebasedemo2017/images/mamp1.png)

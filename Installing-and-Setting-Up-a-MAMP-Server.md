@@ -5,4 +5,4 @@ To install and set up a MAMP server on your computer, first download it from one
 
 When you complete the MAMP installation, you'll see the following display:
 
-![hello](https://github.com/megandalster/homebasedemo2017/master/images/mamp1.gif)
+![](https://github.com/megandalster/homebasedemo2017/blob/master/images/mamp1.png)

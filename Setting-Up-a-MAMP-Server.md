@@ -7,8 +7,7 @@ When you complete the MAMP installation, you'll see the following display:
 
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/mamp0.png)
 
-After selecting **Preferences --> General**, be sure that all four boxes are checked.
+Hitting the **Start** button starts the server.
+Hitting the **WebStart** button opens the Welcome to MAMP page.  Scroll down that page and click the phpmyadmin link to open administrative access to the databases on your server.  lnitially, the phpmyadmin page looks like this:
 
-After selecting **Preferences --> Ports**, be sure that 80 and 3306 are selected.
-
-After selecting **Preferences --> Server**, remember the path to your Document root = /Applications/MAMP/htdocs.  That is where your application's code should be stored whenever it runs on the server at https://localhost:8888.
+![](https://github.com/megandalster/homebasedemo2017/blob/master/images/phpmyadmin.png)

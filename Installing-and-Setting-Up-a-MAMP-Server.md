@@ -6,3 +6,7 @@ To install and set up a MAMP server on your computer, first download it from one
 When you complete the MAMP installation, you'll see the following display:
 
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/mamp0.png)
+
+After selecting **Preferences --> General**, be sure that all four boxes are checked.
+After selecting **Preferences --> Ports**, be sure that 80 and 3306 are selected.
+After selecting **Preferences --> Server**, remember the path to your Document root = /Applications/MAMP/htdocs.  That is where your application's code should be stored whenever it runs on the server at https://localhost.

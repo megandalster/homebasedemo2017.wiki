@@ -12,7 +12,7 @@ Be sure your server is running on http://localhost before installing Homebase.  
 1. Point your browser to http://localhost/homebasedemo2017/index.php in the root directory.  You should see the Homebase login screen.  
 1. Login with Admin7037806282 (same password) to get full administrative access to Homebase on your server.
 
-Usage: Homebase can run stand-alone on a LAMP server or it can be embedded inside an iframe
+Usage: Homebase can run stand-alone on a MAMP server or it can be embedded inside an iframe
 in a browser, which provides easy access for your users.  An example of such an embedding is
 shown at https://npfi.org/homebase-demo/.
 

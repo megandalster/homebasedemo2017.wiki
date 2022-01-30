@@ -13,7 +13,7 @@ Be sure your server is running on http://localhost before installing Homebase.  
 1. Login with Admin7037806282 (same password) to get full administrative access to Homebase on your server.
 
 Usage: Homebase can run stand-alone on a MAMP server or it can be embedded inside an iframe
-in a browser, which provides easy access for your users.  An example of such an embedding is
+in a Web page, which provides easy access for users who can access that page.  An example of such an embedding is
 shown at https://npfi.org/homebase-demo/.
 
 Credits: The original version of Homebase was developed in 2008 by four Bowdoin College students and an instructor for the Ronald McDonald House in Portland, ME.  It was later revised and enhanced in 2011, 2013, and 2015 by other groups of students and installed in the RMH in Bangor, ME, Providence, RI, and Boston, MA. Homebase is currently maintained by NPFI (https://npfi.org).

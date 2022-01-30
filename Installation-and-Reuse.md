@@ -11,7 +11,7 @@ Be sure your MAMP server is running before installing Homebase.  To install Home
     - Fill in the boxes as shown below
 
     - Scroll to the bottom and hit **Go**
-1. Import the file "homebasedb.sql" into your newly created database homebasedb.
+1. On yourd phpmyadmin page, import the file "homebasedb.sql" into your newly created database homebasedb.
 1. Uncompress the file "homebasedemo2017.zip" into the root directory of your server's localhost.
 1. Point your browser to http://localhost:8888/homebasedemo2017/index.php in the root directory.  You should see the Homebase login screen.  
 1. Login with Admin7037806282 (same password) to get full administrative access to Homebase on your server.

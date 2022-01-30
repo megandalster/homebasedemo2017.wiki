@@ -6,7 +6,11 @@ Installation: Homebase runs on an Apache/MySQL/PHP server.  For details on insta
 Be sure your MAMP server is running before installing Homebase.  To install Homebase, 
 
 1. Download [Homebase Demo](https://drive.google.com/drive/folders/1LPwZyPaewlBlhUtufcIDhzMYCMG5pWs6?usp=sharing), which has 2 files: homebasedemo2017.zip and homebasedb.sql
-1. Create a MySQL database "homebasedb" on your server's localhost with user = password = "homebasedb"
+1. On your phpmyadmin page, create a MySQL database "homebasedb" on your server's localhost with user = password = "homebasedb"
+1.1 Select User Accounts --> New User
+1.2 Fill in the boxes as shown below
+
+1.3 Scroll to the bottom and hit **Go**
 1. Import the file "homebasedb.sql" into your newly created database homebasedb.
 1. Uncompress the file "homebasedemo2017.zip" into the root directory of your server's localhost.
 1. Point your browser to http://localhost:8888/homebasedemo2017/index.php in the root directory.  You should see the Homebase login screen.  

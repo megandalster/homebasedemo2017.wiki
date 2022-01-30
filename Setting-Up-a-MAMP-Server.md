@@ -11,4 +11,4 @@ After selecting **Preferences --> General**, be sure that all four boxes are che
 
 After selecting **Preferences --> Ports**, be sure that 80 and 3306 are selected.
 
-After selecting **Preferences --> Server**, remember the path to your Document root = /Applications/MAMP/htdocs.  That is where your application's code should be stored whenever it runs on the server at https://localhost.
+After selecting **Preferences --> Server**, remember the path to your Document root = /Applications/MAMP/htdocs.  That is where your application's code should be stored whenever it runs on the server at https://localhost:8888.

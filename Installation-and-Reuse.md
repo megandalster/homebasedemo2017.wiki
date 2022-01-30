@@ -1,7 +1,7 @@
 Homebase is a web-based application that provides volunteer database and scheduling support
 for the Ronald McDonald Houses in Portland and Bangor, Maine and Providence, Rhode Island.
 
-Installation: Homebase runs on an Apache/MySQL/PHP server.  For details on installing and setting up a MAMP server, go [here](https://github.com/megandalster/homebasedemo2017/wiki/Setting-Up-a-MAMP-Server)
+Installation: Homebase runs on an Apache/MySQL/PHP server.  For details on installing and setting up a MAMP server, go [here](https://github.com/megandalster/homebasedemo2017/wiki/Setting-Up-a-MAMP-Server).
 
 Be sure your MAMP server is running before installing Homebase.  To install Homebase, 
 
@@ -9,7 +9,7 @@ Be sure your MAMP server is running before installing Homebase.  To install Home
 1. On your phpmyadmin page, create a MySQL database "homebasedb" on your server's localhost with user = password = "homebasedb"
     - Select User Accounts --> New User
     - Fill in the boxes as shown below
-
+![](https://github.com/megandalster/homebasedemo2017/blob/master/images/newuser.png)
     - Scroll to the bottom and hit **Go**
 1. On yourd phpmyadmin page, import the file "homebasedb.sql" into your newly created database homebasedb.
 1. Uncompress the file "homebasedemo2017.zip" into the root directory of your server's localhost.

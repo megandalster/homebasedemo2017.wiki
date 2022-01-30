@@ -12,3 +12,11 @@ Hitting the **Start** button starts the server.
 Hitting the **WebStart** button opens the Welcome to MAMP page.  Scroll down that page and click the phpmyadmin link to open administrative access to the databases on your server.  lnitially, the phpmyadmin page looks like this:
 
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/phpmyadmin.png)
+
+The databases are listed in the left-hand column of this page.  Across the top are the tabs you'll use to create and modify your databases.  The key tabs here are:
+
+**User Accounts** for creating a new database, user, and password
+
+**Import** for initializing a database with values from a .sql text file
+
+**Export** for backing up a database to a .sql text file

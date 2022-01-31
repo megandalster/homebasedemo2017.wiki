@@ -9,7 +9,7 @@ When you complete the MAMP installation, you'll see the following display:
 
 Hitting the **Start/Stop** button starts/stops the server.
 
-Hitting the **WebStart** button opens the Welcome to MAMP page.  Scroll down that page and click the phpmyadmin link to open administrative access to the databases on your server.  lnitially, the phpmyadmin page looks like this:
+Hitting the **WebStart** button opens the Welcome to MAMP page.  Scroll down that page and click the **phpmyadmin** link to open administrative access to the databases on your server.  lnitially, the phpmyadmin page looks like this:
 
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/phpmyadmin.png)
 

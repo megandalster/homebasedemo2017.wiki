@@ -23,7 +23,7 @@ Be sure your MAMP server is running before installing Homebase.  To install Home
         git clone https://github.com/megandalster/homebasedemo2017
  
 1. Point your browser to http://localhost:8888/homebasedemo2017/index.php.  You should see the following Homebase login screen.
-![](https://github.com/megandalster/homebasedemo2017/blob/master/images/import.png)  
+![](https://github.com/megandalster/homebasedemo2017/blob/master/images/login.png)  
 1. Login with Admin7037806282 (same password) to get full administrative access to Homebase on your server.
 
 Usage: Homebase can run stand-alone on a MAMP server such as this one, or it can be embedded in a Web page inside an "iFrame" such as the one shown at https://npfi.org/homebase-demo/.

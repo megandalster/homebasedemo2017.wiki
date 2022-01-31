@@ -5,25 +5,23 @@ Installation: Homebase runs on an Apache/MySQL/PHP server.  For details on insta
 
 Be sure your MAMP server is running before installing Homebase.  To install Homebase, 
 
-1. Download [Homebase Demo](https://drive.google.com/drive/folders/1LPwZyPaewlBlhUtufcIDhzMYCMG5pWs6?usp=sharing), which has 2 files: homebasedemo2017.zip and homebasedb.sql
+1. Download the database [homebasedb.sql](https://drive.google.com/file/d/12zEW0YIhjNu9e_yyYXcpABukxxYJU0qA/view?usp=sharing).
 1. On your phpmyadmin page, create a MySQL database "homebasedb" on your server's localhost with user = password = "homebasedb"
     - Select User Accounts --> New User
     - Fill in the boxes as shown below
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/newuser.png)
     - Scroll to the bottom and hit **Go**
     - Your new database "homebasedb" should now appear in the list of databases on the left of your phpmyadmin page.
-1. On your phpmyadmin page, import the file "homebasedb.sql" into your newly created database homebasedb.
+1. On your phpmyadmin page, import your downloaded database "homebasedb.sql" into your newly created database with the same name.
     - select "homebasedb" on the list of databases on the left.
     - select **Import** from the top menu, and choose the file homebasedb.sql from your Downloads as shown below:
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/import.png)
     - scroll to the bottom and hit **Go**
-1. Uncompress the file "homebasedemo2017.zip" into the root directory of your server's localhost.
+1. Clone the github repository .
 1. Point your browser to http://localhost:8888/homebasedemo2017/index.php in the root directory.  You should see the Homebase login screen.  
 1. Login with Admin7037806282 (same password) to get full administrative access to Homebase on your server.
 
-Usage: Homebase can run stand-alone on a MAMP server or it can be embedded in an iframe
-in a Web page, which provides easy access for users who can access that page.  An example of such an embedding is
-shown at https://npfi.org/homebase-demo/.
+Usage: Homebase can run stand-alone on a MAMP server such as this one, or it can be embedded in a Web page inside an "iFrame" such as the one shown at https://npfi.org/homebase-demo/.
 
 Credits: The original version of Homebase was developed in 2008 by four Bowdoin College students and an instructor for the Ronald McDonald House in Portland, ME.  It was later revised and enhanced in 2011, 2013, and 2015 by other groups of students and installed in the RMH in Bangor, ME, Providence, RI, and Boston, MA. Homebase is currently maintained by NPFI (https://npfi.org).
 

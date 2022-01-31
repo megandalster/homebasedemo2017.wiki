@@ -17,8 +17,13 @@ Be sure your MAMP server is running before installing Homebase.  To install Home
     - select **Import** from the top menu, and choose the file homebasedb.sql from your Downloads as shown below:
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/import.png)
     - scroll to the bottom and hit **Go**
-1. Clone the github repository .
-1. Point your browser to http://localhost:8888/homebasedemo2017/index.php in the root directory.  You should see the Homebase login screen.  
+1. Clone the github repository megandalster/homebasedeom2017 into your root directory /Applications/MAMP/htdocs.
+    - in a terminal window, execute the following commands:
+        cd /Applicatons/MAMP/htdocs
+        git clone https://github.com/megandalster/homebasedemo2017
+ 
+1. Point your browser to http://localhost:8888/homebasedemo2017/index.php.  You should see the following Homebase login screen.
+![](https://github.com/megandalster/homebasedemo2017/blob/master/images/import.png)  
 1. Login with Admin7037806282 (same password) to get full administrative access to Homebase on your server.
 
 Usage: Homebase can run stand-alone on a MAMP server such as this one, or it can be embedded in a Web page inside an "iFrame" such as the one shown at https://npfi.org/homebase-demo/.

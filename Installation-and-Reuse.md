@@ -8,7 +8,7 @@ Be sure your MAMP server is running before installing Homebase.  To install Home
 1. Download the database [homebasedb.sql](https://drive.google.com/file/d/12zEW0YIhjNu9e_yyYXcpABukxxYJU0qA/view?usp=sharing).
 1. On your phpmyadmin page, create a MySQL database "homebasedb" on your server's localhost with user = password = "homebasedb"
     - Select User Accounts --> New User
-    - Fill in the boxes as shown below
+    - Fill in the boxes as shown
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/newuser.png)
     - Scroll to the bottom and hit **Go**
     - Your new database "homebasedb" should now appear in the list of databases on the left of your phpmyadmin page.

@@ -27,7 +27,7 @@ Be sure your MAMP server is running before installing Homebase.  To install Home
         - cd /Applications/MAMP/htdocs
         - git clone https://github.com/yourgithubaccount/yourteamsrepo
 
-1. Point your browser to http://localhost/homebasedemo2017/index.php.  You should see the following Homebase login screen.
+1. Each team member can then point their browser to http://localhost/yourteamsrepo/index.php.  You should see the following Homebase login screen.
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/login.png)  
 1. Login with Username = Password = Admin7037806282 to get full administrative access to Homebase on your server.
 

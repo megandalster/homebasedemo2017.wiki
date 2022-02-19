@@ -17,7 +17,7 @@ Be sure your MAMP server is running before installing Homebase.  To install Home
     - Select **Import** from the top menu, and choose the file homebasedb.sql from your Downloads as shown below:
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/import.png)
     - Scroll to the bottom and hit **Go**
-1. To set up for code sharing with your team, one member should mirror the github repository megandalster/homebasedemo2017 into your team's own github repository, _yourgithubaccount/yourteamsrepo_.
+1. To set up for code sharing with your team, one member should mirror the github repository _megandalster/homebasedemo2017_ into your team's own github repository, _yourgithubaccount/yourteamsrepo_.
     - Log into _yourgithubaccount_
     - In a terminal window, execute the following commands:
         - cd /Applicatons/MAMP/htdocs

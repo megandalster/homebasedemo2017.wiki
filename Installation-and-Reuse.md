@@ -13,19 +13,19 @@ Be sure your MAMP server is running before installing Homebase.  To install Home
     - Scroll to the bottom and hit **Go**
     - Your new database "homebasedb" should now appear in the list of databases on the left of your phpmyadmin page.
 1. On your phpmyadmin page, import your downloaded database "homebasedb.sql" into your newly created database with the same name.
-    - select "homebasedb" on the list of databases on the left.
-    - select **Import** from the top menu, and choose the file homebasedb.sql from your Downloads as shown below:
+    - Select "homebasedb" on the list of databases on the left.
+    - Select **Import** from the top menu, and choose the file homebasedb.sql from your Downloads as shown below:
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/import.png)
-    - scroll to the bottom and hit **Go**
+    - Scroll to the bottom and hit **Go**
 1. To set up for code sharing with your team, one member should mirror the github repository megandalster/homebasedemo2017 into your team's own github repository, _yourgithubaccount/yourteamsrepo_.
-    - in a terminal window, execute the following commands:
+    - Log into _yourgithubaccount_
+    - In a terminal window, execute the following commands:
         - cd /Applicatons/MAMP/htdocs
         - git clone https://github.com/megandalster/homebasedemo2017
         - cd homebasedemo2017
-        - git push --mirror https://github.com/yourgithubaccount/yourteamsrepo
-        (this step will ask for a password to 'yourgithubaccount')   
+        - git push --mirror https://github.com/yourgithubaccount/yourteamsrepo   
 1. Each team member should then clone this mirror into their own local directory.
-    - in a terminal window, execute the following commands:
+    - In a terminal window, execute the following commands:
         - cd /Applications/MAMP/htdocs
         - git clone https://github.com/yourgithubaccount/yourteamsrepo
 

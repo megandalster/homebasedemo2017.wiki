@@ -17,19 +17,19 @@ Be sure your MAMP server is running before installing Homebase.  To install Home
     - select **Import** from the top menu, and choose the file homebasedb.sql from your Downloads as shown below:
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/import.png)
     - scroll to the bottom and hit **Go**
-1. To set up for code sharing with your team, one member should mirror the github repository megandalster/homebasedemo2017 into your team's own github repository, yourgithubaccount/yourteamsrepo.
+1. To set up for code sharing with your team, one member should mirror the github repository megandalster/homebasedemo2017 into your team's own github repository, _yourgithubaccount/yourteamsrepo_.
     - in a terminal window, execute the following commands:
         - cd /Applicatons/MAMP/htdocs
         - git clone https://github.com/megandalster/homebasedemo2017
         - cd homebasedemo2017
-        - git push --mirror https://github.com/yourgithubaccount/yourteamsrepo 
+        - git push --mirror https://github.com/_yourgithubaccount/yourteamsrepo _
         (this step will ask for a password to 'yourgithubaccount')   
 1. Each team member should then clone this mirror into their own local directory.
     - in a terminal window, execute the following commands:
         - cd /Applications/MAMP/htdocs
-        - git clone https://github.com/yourgithubaccount/yourteamsrepo
+        - git clone https://github.com/_yourgithubaccount/yourteamsrepo_
 
-1. Each team member can then point their browser to http://localhost/yourteamsrepo/index.php.  You should see the following Homebase login screen.
+1. Each team member can then point their browser to http://localhost/_yourteamsrepo_/index.php.  You should see the following Homebase login screen.
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/login.png)  
 1. Login with Username = Password = Admin7037806282 to get full administrative access to Homebase on your server.
 

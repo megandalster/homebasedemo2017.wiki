@@ -7,6 +7,10 @@ When you complete the MAMP installation and run MAMP, you'll see the following d
 
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/mamp0.png)
 
+Hitting the **Preferences** button will give you this:
+
+![](https://github.com/megandalster/homebasedemo2017/blob/master/images/mamp2.png)
+
 Hitting the **Start/Stop** button starts/stops the server.
 
 Hitting the **WebStart** button opens the Welcome to MAMP page.  Scroll down that page and click the **phpmyadmin** link to open administrative access to the databases on your server.  lnitially, the phpmyadmin page looks like this:

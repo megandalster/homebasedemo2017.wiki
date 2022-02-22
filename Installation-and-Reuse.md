@@ -19,7 +19,7 @@ Be sure your MAMP server is running before installing Homebase.  To install Home
     - Scroll to the bottom and hit **Go**
 1. To set up for code sharing with your team, one member should mirror the github repository _megandalster/homebasedemo2017_ into your team's own github repository, _yourgithubaccount/yourteamsrepo_.
     - Log into _yourgithubaccount_
-    - On github, create the blank repository _yourteamsrepo_
+    - On github, create or access the blank repository _yourteamsrepo_
     - In a terminal window, execute the following commands:
         - cd /Applications/MAMP/htdocs
         - git clone https://github.com/megandalster/homebasedemo2017

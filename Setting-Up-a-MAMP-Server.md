@@ -13,9 +13,9 @@ Hitting the **Preferences** button will give you this:
 
 Here, you should select "Set Web and MySQL ports to 80 & 3306, and then hit **OK**.
 
-Now you can hit the **Start/Stop** button to start the server.
+Now, you should hit the **Stop/Start** button to stop and then restart the server.
 
-Hitting the **WebStart** button opens the Welcome to MAMP page.  Scroll down that page and click the **phpmyadmin** link to open administrative access to the databases on your server.  Initially, the phpmyadmin page looks like this:
+Finally, if you hit the **WebStart** button, you will see the Welcome to MAMP page.  Scroll down that page and click the **phpmyadmin** link to open administrative access to the databases on your server.  Initially, the phpmyadmin page looks like this:
 
 ![](https://github.com/megandalster/homebasedemo2017/blob/master/images/phpmyadmin.png)
 

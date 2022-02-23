@@ -3,7 +3,9 @@ for the Ronald McDonald Houses in Portland and Bangor, Maine and Providence, Rho
 
 **Installation**: Homebase runs on an Apache/MySQL/PHP server.  For details on installing and setting up a MAMP server, go [here](https://github.com/megandalster/homebasedemo2017/wiki/Setting-Up-a-MAMP-Server).
 
-Be sure your MAMP server is running before installing Homebase.  To install Homebase, 
+Be sure your MAMP server is running before installing Homebase.  Also, be sure you have your GitHub account name and token, which that will be needed in Step 4 below.
+
+To install Homebase, 
 
 1. Download the database [homebasedb.sql](https://drive.google.com/file/d/12zEW0YIhjNu9e_yyYXcpABukxxYJU0qA/view?usp=sharing).
 1. On your phpmyadmin page, create a MySQL database "homebasedb" on your server's localhost with user = password = "homebasedb"

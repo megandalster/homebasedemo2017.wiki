@@ -3,43 +3,30 @@ for the Ronald McDonald Houses in Portland and Bangor, Maine and Providence, Rho
 
 **Installation**: Homebase runs on an Apache/MySQL/PHP server.  For details on installing and setting up a MAMP server, go [here](https://github.com/megandalster/homebasedemo2017/wiki/Setting-Up-a-MAMP-Server).
 
-Be sure your MAMP server is running before installing Homebase.  Also, be sure you have your GitHub account name and token, which that will be needed in Step 4 below.
+Be sure your MAMP server is running before installing Homebase.  Also, be sure you have your GitHub account ID (like megandalster) and token, as shown below.
 
 To obtain a GitHub token, you will need to verify your email, as follows:
-1.  Log into GitHub using your account name and password.
+1.  Log into GitHub using your account ID and password.
 1.  In the upper-right corner of any page, click your profile photo, then click Settings. 
 1.  In the "Access" section of the sidebar, click 
-    - Emails. (if it does not say *unverified* then you have already verified your email
+    - Emails. (if it does not say _unverified_ then you have already verified your email
     - Under your email address, click Resend verification email. 
     - GitHub will send you an email with a link in it. After you click that link, you'll be taken to your GitHub dashboard and see a confirmation banner. 
+1.  In the upper-right corner of any page, click your profile photo, then click Settings. 
+1.  In the left sidebar, click 
+    - Developer settings. 
+    - In the left sidebar, click Personal access tokens. 
+1.  Click Generate new token. 
+    - Give your token a descriptive name. 
+    - To give your token an expiration, select the Expiration drop-down menu, then click "no expiration date"
+    - Select the scopes, or permissions, you'd like to grant this token. 
+    - To use your token to access repositories from the command line, select repo.
+1.  Click Generate token. 
 
-In the upper-right corner of any page, click your profile photo, then click Settings. 
-
-In the left sidebar, click 
-•  Developer settings. 
-
-•  In the left sidebar, click Personal access tokens. 
-•  Click Generate new token. 
-•  Give your token a descriptive name. 
-•  To give your token an expiration, select the Expiration drop-down menu, then click a default or use the calendar picker.  Either do it to the end of the semester or no expiration date 
-•  Select the scopes, or permissions, you'd like to grant this token. To use your token to access repositories from the command line, select repo.
-
-•  Click Generate token. 
-
-
-Step 4
-•  To set up for code sharing with your team, one member should mirror the github repository megandalster/homebasedemo2017 into your team's own github repository, yourgithubaccount/yourteamsrepo.
-Log into yourgithubaccount 
-On github, create or access the blank repository yourteamsrepo 
-In a terminal window, execute the following commands: 
-cd /Applications/MAMP/htdocs (on Windows, it's c:\MAMP\htdocs)
-git clone https://github.com/megandalster/homebasedemo2017 
-cd homebasedemo2017
-git push --mirror https://github.com/yourgithubaccount/yourteamsrepo 
-You will need your account name and the token you created in step 3.5. not your password
+Be sure to save your GitHub account's token in a safe place.  You will be using it often whenever you commit code to your team's repository.
 
 
-To install Homebase, 
+Now, to install Homebase, 
 
 1. Download the database [homebasedb.sql](https://drive.google.com/file/d/12zEW0YIhjNu9e_yyYXcpABukxxYJU0qA/view?usp=sharing).
 1. On your phpmyadmin page, create a MySQL database "homebasedb" on your server's localhost with user = password = "homebasedb"
@@ -61,7 +48,7 @@ To install Homebase,
         - git clone https://github.com/megandalster/homebasedemo2017
         - cd homebasedemo2017
         - git push --mirror https://github.com/yourgithubaccount/yourteamsrepo 
-            - You will need your GitHub account name and token here, not your password.  
+            - You will need to enter your GitHub account ID and token here, not your password.  
 1. Each team member should then clone this mirror into their own local directory.
     - In a terminal window, execute the following commands:
         - cd /Applications/MAMP/htdocs (on Windows, it's c:\MAMP\htdocs)

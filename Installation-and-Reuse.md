@@ -24,7 +24,8 @@ Be sure your MAMP server is running before installing Homebase.  To install Home
         - cd /Applications/MAMP/htdocs (on Windows, it's c:\MAMP\htdocs)
         - git clone https://github.com/megandalster/homebasedemo2017
         - cd homebasedemo2017
-        - git push --mirror https://github.com/yourgithubaccount/yourteamsrepo   
+        - git push --mirror https://github.com/yourgithubaccount/yourteamsrepo 
+            - You will need your GitHub account name and token here, not your password.  
 1. Each team member should then clone this mirror into their own local directory.
     - In a terminal window, execute the following commands:
         - cd /Applications/MAMP/htdocs (on Windows, it's c:\MAMP\htdocs)

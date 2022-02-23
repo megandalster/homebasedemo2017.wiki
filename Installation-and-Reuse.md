@@ -13,14 +13,12 @@ To obtain a GitHub token, you will need to verify your email, as follows:
     - Under your email address, click Resend verification email. 
     - GitHub will send you an email with a link in it. After you click that link, you'll be taken to your GitHub dashboard and see a confirmation banner. 
 1.  In the upper-right corner of any page, click your profile photo, then click Settings. 
-1.  In the left sidebar, click 
-    - Developer settings. 
-    - In the left sidebar, click Personal access tokens. 
+    - In the left sidebar, click Developer settings. 
+    - Now in the left sidebar, click Personal access tokens. 
 1.  Click Generate new token. 
     - Give your token a descriptive name. 
-    - To give your token an expiration, select the Expiration drop-down menu, then click "no expiration date"
-    - Select the scopes, or permissions, you'd like to grant this token. 
-    - To use your token to access repositories from the command line, select repo.
+    - Select the Expiration drop-down menu, and click "no expiration date"
+    - Select the scopes, or permissions, you'd like to grant this token. (To use your token to access repositories from the command line, select repo.)
 1.  Click Generate token. 
 
 Be sure to save a copy of your GitHub token in a safe place.  You will be using it often whenever you commit code to your team's repository.

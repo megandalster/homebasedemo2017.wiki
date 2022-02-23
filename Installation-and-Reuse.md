@@ -23,8 +23,7 @@ To obtain a GitHub token, you will need to verify your email, as follows:
     - To use your token to access repositories from the command line, select repo.
 1.  Click Generate token. 
 
-Be sure to save your GitHub account's token in a safe place.  You will be using it often whenever you commit code to your team's repository.
-
+Be sure to save a copy of your GitHub token in a safe place.  You will be using it often whenever you commit code to your team's repository.
 
 Now, to install Homebase, 
 

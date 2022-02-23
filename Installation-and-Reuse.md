@@ -9,7 +9,7 @@ To obtain a GitHub token, you will need to verify your email, as follows:
 1.  Log into GitHub using your account ID and password.
 1.  In the upper-right corner of any page, click your profile photo, then click Settings. 
 1.  In the "Access" section of the sidebar, click 
-    - Emails. (if it does not say _unverified_ then you have already verified your email
+    - Emails. (if it does not say _unverified_ then you have already verified your email)
     - Under your email address, click Resend verification email. 
     - GitHub will send you an email with a link in it. After you click that link, you'll be taken to your GitHub dashboard and see a confirmation banner. 
 1.  In the upper-right corner of any page, click your profile photo, then click Settings. 
